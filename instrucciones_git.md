@@ -48,8 +48,8 @@ Git necesita saber quién eres para registrar correctamente tus cambios. Esta co
 Abre una terminal (menú **"Ver"** -> **"Terminal"**) y escribe:
 
 ```bash
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu.email@alum.us.es"
+git config --global user.name "carlos27-art"
+git config --global user.email "carlosbonillanavarrohijo@gmail.com"
 ```
 
 Esto guardará tu identidad para todos los repositorios que uses en ese equipo. Ya no tendrás que hacerlo para otros proyectos.
